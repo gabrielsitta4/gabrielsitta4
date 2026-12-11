@@ -39,7 +39,7 @@ I make game mods and Linux desktop tools
 
 Full list in [game-mods](https://github.com/gabrielsitta4/game-mods).
 
-Outside games I made [DockPlus](https://github.com/gabrielsitta4/dockplus), a dock for Omarchy, [omarchy-widgets](https://github.com/gabrielsitta4/omarchy-widgets) for its bar, the [Liquid Glass](https://github.com/gabrielsitta4/omarchy-liquid-glass-theme) theme and [cctop](https://github.com/gabrielsitta4/cctop), an AI usage monitor for KDE, GNOME and Waybar.
+Outside games I made [DockPlus](https://github.com/gabrielsitta4/dockplus), a dock for Omarchy, [omarchy-widgets](https://github.com/gabrielsitta4/omarchy-widgets) for its bar and the [Liquid Glass](https://github.com/gabrielsitta4/omarchy-liquid-glass-theme) theme.
 
 I'm learning Rust these days, so the new tools I start are written in it.
 
