@@ -1,4 +1,4 @@
-name: Pac-Man contribution graph
+name: Snake contribution graph
 
 on:
   schedule:
@@ -13,12 +13,21 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
-      - uses: abozanona/pacman-contribution-graph@v5.3.2
+      - uses: actions/checkout@v7
+
+      - uses: Platane/snk/svg-only@v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: pacman
+          outputs: |
+            dist/snake.svg?palette=github-light
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Redraw the snake
+        run: |
+          rustc -O --edition 2024 scripts/snake.rs -o "$RUNNER_TEMP/snake"
+          "$RUNNER_TEMP/snake" dist/snake.svg dist/snake-dark.svg
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

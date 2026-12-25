@@ -40,9 +40,9 @@ Websites and software for your business: [bcmdigitall.com.br](https://bcmdigital
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielsitta4/gabrielsitta4/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielsitta4/gabrielsitta4/output/pacman-contribution-graph.svg">
-  <img src="https://raw.githubusercontent.com/gabrielsitta4/gabrielsitta4/output/pacman-contribution-graph.svg" alt="Pac-Man eating the contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrielsitta4/gabrielsitta4/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrielsitta4/gabrielsitta4/output/snake.svg">
+  <img src="https://raw.githubusercontent.com/gabrielsitta4/gabrielsitta4/output/snake.svg" alt="Snake eating the contribution graph">
 </picture>
 
 </div>
