@@ -29,15 +29,7 @@ I make game mods and Linux desktop tools
 
 </div>
 
-**Most downloaded**
-
-- [Give Me Everything](https://www.nexusmods.com/cyberpunk2077/mods/31460), a cheat menu for Cyberpunk 2077 with versions for 25+ games
-- [UnequipMods](https://www.nexusmods.com/cyberpunk2077/mods/31701) for Cyberpunk 2077
-- [Drone Companion](https://www.nexusmods.com/cyberpunk2077/mods/32572) for Cyberpunk 2077
-- [FindMyRide](https://www.nexusmods.com/cyberpunk2077/mods/31610) for Cyberpunk 2077
-- [QuestGuide](https://www.nexusmods.com/cyberpunk2077/mods/31784) for Cyberpunk 2077
-
-Full list in [game-mods](https://github.com/gabrielsitta4/game-mods).
+I make [Give Me Everything](https://www.nexusmods.com/cyberpunk2077/mods/31460), a cheat menu for Cyberpunk 2077, Elden Ring, Skyrim and many other games. All my mods are in [game-mods](https://github.com/gabrielsitta4/game-mods), with the store page and the latest download of each one.
 
 Outside games I made [DockPlus](https://github.com/gabrielsitta4/dockplus), a dock for Omarchy, [omarchy-widgets](https://github.com/gabrielsitta4/omarchy-widgets) for its bar and the [Liquid Glass](https://github.com/gabrielsitta4/omarchy-liquid-glass-theme) theme.
 
