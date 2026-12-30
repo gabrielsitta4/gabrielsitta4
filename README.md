@@ -31,7 +31,7 @@ I make game mods and Linux desktop tools
 
 I make [Give Me Everything](https://www.nexusmods.com/cyberpunk2077/mods/31460), a cheat menu for Cyberpunk 2077, Elden Ring, Skyrim and many other games. All my mods are in [game-mods](https://github.com/gabrielsitta4/game-mods), with the store page and the latest download of each one.
 
-Outside games I made [DockPlus](https://github.com/gabrielsitta4/dockplus), a dock for Omarchy, [omarchy-widgets](https://github.com/gabrielsitta4/omarchy-widgets) for its bar and the [Liquid Glass](https://github.com/gabrielsitta4/omarchy-liquid-glass-theme) theme.
+Outside games I made [DockPlus](https://github.com/gabrielsitta4/omarchy-dockplus), a dock that replaces the bar on Omarchy, and the [Liquid Glass](https://github.com/gabrielsitta4/omarchy-liquid-glass-theme) theme.
 
 I'm learning Rust these days, so the new tools I start are written in it.
 
